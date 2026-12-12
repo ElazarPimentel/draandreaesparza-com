@@ -573,8 +573,8 @@ export default function HomePage() {
             />
             <ExpandableCard
               icon="🌐"
-              title="Derecho Internacional Privado - Restitución de Menores"
-              summary={<p>Restitución internacional de menores, sustracción de menores, Convenio de La Haya, casos transfronterizos, jurisdicción internacional y derecho internacional privado.</p>}
+              title="Restitución internacional de menores en Argentina"
+              summary={<p>¿Tu hijo fue trasladado a otro país sin tu consentimiento? ¿Viajó al extranjero y no regresó?</p>}
               expanded={
                 <>
                   <h4>Normativa aplicable:</h4>
@@ -587,9 +587,9 @@ export default function HomePage() {
               }
               links={
                 <p>
-                  <a href="/servicios/derecho-familia" className="service-card-link">Ver servicio completo</a>
+                  <TrackedLink href="/servicios/restitucion-internacional-de-menores" trackEvent="cta_click" trackSource="home_restitucion" className="service-card-link">Ver asesoramiento y representación jurídica</TrackedLink>
                   {' · '}
-                  <a href="/servicios/derecho-familia-internacional" className="service-card-link">Familia y sucesiones internacionales</a>
+                  <TrackedLink href="/servicios/derecho-familia-internacional" trackEvent="cta_click" trackSource="home_familia_internacional" className="service-card-link">Familia y sucesiones internacionales</TrackedLink>
                 </p>
               }
             />

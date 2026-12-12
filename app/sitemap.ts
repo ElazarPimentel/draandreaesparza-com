@@ -14,6 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     'violencia-familiar',
     'medida-proteccion-excepcional',
     'derecho-familia-internacional',
+    'restitucion-internacional-de-menores',
   ]
 
   const articles = [
