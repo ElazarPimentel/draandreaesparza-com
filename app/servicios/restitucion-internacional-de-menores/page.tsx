@@ -71,6 +71,12 @@ export default function RestitucionInternacionalPage() {
             <li>Régimen de comunicación y contacto transfronterizo.</li>
             <li>Autorizaciones de viaje y cambios de residencia internacional.</li>
           </ul>
+          <h2>Guías para familias con vínculos en distintos países</h2>
+          <ul>
+            <li><TrackedLink href="/articulos/volver-al-pais-de-origen-con-hijos-traslado-internacional" trackEvent="cta_click" trackSource="restitucion_guia_traslado">Volver al país de origen con hijos</TrackedLink></li>
+            <li><TrackedLink href="/articulos/cambio-residencia-hijos-autorizacion-judicial" trackEvent="cta_click" trackSource="restitucion_guia_residencia">Cambiar la residencia de los hijos y solicitar autorización judicial</TrackedLink></li>
+            <li><TrackedLink href="/articulos/hijos-viven-en-otro-pais-mantener-vinculo" trackEvent="cta_click" trackSource="restitucion_guia_vinculo">Mantener el vínculo con hijos que viven en otro país</TrackedLink></li>
+          </ul>
           <h2>Dra. María Andrea Esparza</h2>
           <p>Abogada egresada de la Universidad de Buenos Aires en 1996.</p>
           <p>Docente universitaria de Derecho Internacional Privado y Derecho Internacional de Niños, Niñas y Adolescentes.</p>
