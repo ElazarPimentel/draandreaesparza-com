@@ -5,7 +5,7 @@ import JsonLd from '@/components/JsonLd'
 import TrackedLink from '@/components/TrackedLink'
 
 const CANONICAL = 'https://draandreaesparza.com/articulos/interes-superior-nino-tratados-internacionales'
-const PDF_URL = '/articulos/interes-superior-del-ni%C3%B1o-vs-cumplimiento-de-tratados-internacionales-revista-panama.pdf'
+const PDF_URL = '/articulos/interes-superior-del-nino-vs-cumplimiento-de-tratados-internacionales-revista-panama.pdf'
 
 export const metadata: Metadata = {
   title: '¿Interés Superior del Niño o Cumplir el Tratado? Sustracción de Menores | Dra. Esparza',

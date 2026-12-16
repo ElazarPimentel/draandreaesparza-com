@@ -755,7 +755,7 @@ export default function HomePage() {
               <div className="publication-meta"><span>Marzo 2015</span><span>•</span><span>Revista Panamá</span></div>
               <div className="publication-actions">
                 <TrackedLink href="/articulos/interes-superior-nino-tratados-internacionales" trackEvent="publication_click" trackSource="homepage_read_article" className="read-btn">📖 Leer artículo</TrackedLink>
-                <TrackedLink href="/articulos/interes-superior-del-niño-vs-cumplimiento-de-tratados-internacionales-revista-panama.pdf" trackEvent="publication_click" trackSource="homepage_download_pdf" className="download-btn" download>📥 PDF</TrackedLink>
+                <TrackedLink href="/articulos/interes-superior-del-nino-vs-cumplimiento-de-tratados-internacionales-revista-panama.pdf" trackEvent="publication_click" trackSource="homepage_download_pdf" className="download-btn" download>📥 PDF</TrackedLink>
               </div>
             </div>
             <div className="publication-card">

@@ -22,7 +22,18 @@ export default function RestitucionInternacionalPage() {
       <JsonLd data={[
         {
           '@context': 'https://schema.org', '@type': 'Service', name, description, url,
-          provider: { '@type': 'LegalService', name: 'Dra. María Andrea Esparza', url: site },
+          provider: {
+            '@type': 'LegalService',
+            name: 'Estudio Jurídico Dra. Andrea Esparza',
+            url: site,
+            address: {
+              '@type': 'PostalAddress',
+              streetAddress: 'Uruguay 651, Piso 14, Of. I',
+              addressLocality: 'Ciudad Autónoma de Buenos Aires',
+              postalCode: 'C1015ABM',
+              addressCountry: 'AR',
+            },
+          },
           areaServed: 'Argentina',
         },
         {
