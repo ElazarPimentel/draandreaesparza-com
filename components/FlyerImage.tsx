@@ -5,12 +5,13 @@ import { createPortal } from 'react-dom'
 
 interface FlyerImageProps {
   src: string
+  thumbnailSrc?: string
   alt: string
   width: number
   height: number
 }
 
-export default function FlyerImage({ src, alt, width, height }: FlyerImageProps) {
+export default function FlyerImage({ src, thumbnailSrc, alt, width, height }: FlyerImageProps) {
   const [isOpen, setIsOpen] = useState(false)
   const [baseWidth, setBaseWidth] = useState(640)
   const [zoom, setZoom] = useState(1)
@@ -18,6 +19,8 @@ export default function FlyerImage({ src, alt, width, height }: FlyerImageProps)
   const [dragStart, setDragStart] = useState<{ pointerId: number; x: number; y: number; offsetX: number; offsetY: number } | null>(null)
   const [hasDragged, setHasDragged] = useState(false)
   const triggerRef = useRef<HTMLButtonElement>(null)
+  const dialogRef = useRef<HTMLDivElement>(null)
+  const closeRef = useRef<HTMLButtonElement>(null)
   const aspectRatio = width / height
 
   const openViewer = () => {
@@ -59,7 +62,7 @@ export default function FlyerImage({ src, alt, width, height }: FlyerImageProps)
     isOpen
       ? createPortal(
           <div className="image-modal-backdrop" role="presentation" onClick={closeViewer}>
-            <div className="image-modal" role="dialog" aria-modal="true" aria-label="Imagen ampliada" onClick={event => event.stopPropagation()}>
+            <div ref={dialogRef} className="image-modal" role="dialog" aria-modal="true" aria-label="Imagen ampliada" onClick={event => event.stopPropagation()}>
               <div
                 className="image-modal-body"
                 onClick={event => {
@@ -115,7 +118,7 @@ export default function FlyerImage({ src, alt, width, height }: FlyerImageProps)
                 <button type="button" onClick={resetView}>
                   Restablecer
                 </button>
-                <button type="button" onClick={closeViewer}>
+                <button ref={closeRef} type="button" onClick={closeViewer}>
                   Cerrar
                 </button>
               </div>
@@ -127,10 +130,25 @@ export default function FlyerImage({ src, alt, width, height }: FlyerImageProps)
 
   useEffect(() => {
     if (!isOpen) return
+    const trigger = triggerRef.current
+    closeRef.current?.focus()
 
     const handleKeyDown = (event: KeyboardEvent) => {
       if (event.key === 'Escape') {
         closeViewer()
+      }
+      if (event.key === 'Tab') {
+        const buttons = dialogRef.current?.querySelectorAll('button')
+        if (!buttons?.length) return
+        const first = buttons[0]
+        const last = buttons[buttons.length - 1]
+        if (event.shiftKey && document.activeElement === first) {
+          event.preventDefault()
+          last.focus()
+        } else if (!event.shiftKey && document.activeElement === last) {
+          event.preventDefault()
+          first.focus()
+        }
       }
     }
 
@@ -140,14 +158,15 @@ export default function FlyerImage({ src, alt, width, height }: FlyerImageProps)
     return () => {
       document.removeEventListener('keydown', handleKeyDown)
       document.body.classList.remove('modal-open')
+      trigger?.focus()
     }
   }, [isOpen])
 
   return (
     <>
-      <button ref={triggerRef} type="button" className="flyer-image-button" onClick={openViewer} aria-label="Ampliar imagen">
+      <button ref={triggerRef} type="button" className="flyer-image-button" onClick={openViewer} aria-label={`Ampliar imagen: ${alt}`} aria-haspopup="dialog">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={src} alt={alt} width={width} height={height} loading="lazy" />
+        <img src={thumbnailSrc ?? src} alt={alt} width={width} height={height} loading="lazy" />
       </button>
 
       {modal}

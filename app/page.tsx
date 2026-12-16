@@ -231,14 +231,14 @@ export default function HomePage() {
           <h2>Recursos y Novedades</h2>
           <div className="cards-grid flyers-grid">
             <div className="specialty-card flyer-card">
-              <FlyerImage src="/assets/images/flyers/cert-publicacion-ridca-9-ninez-haya-1996-2026-11-10.webp" alt="Certificado de publicación de María Andrea Esparza en RIDCA, Edición Nº 9, Derecho Civil y Comercial, emitido el 10 de noviembre de 2026." width={1135} height={805} />
+              <FlyerImage src="/assets/images/flyers/cert-publicacion-ridca-9-ninez-haya-1996-2026-11-10.webp" thumbnailSrc="/assets/images/flyers/cert-publicacion-ridca-9-ninez-haya-1996-2026-11-10-480.webp" alt="Certificado de publicación de María Andrea Esparza en RIDCA, Edición Nº 9, Derecho Civil y Comercial, emitido el 10 de noviembre de 2026." width={1135} height={805} />
               <h3>Publicación en RIDCA: protección internacional de la niñez</h3>
               <p>Un nuevo instrumento internacional en materia de niñez se incorpora a la República Argentina. Artículo de María Andrea Esparza sobre la Convención de La Haya de 1996, publicado en la Edición Nº 9 de RIDCA. Certificado emitido el 10 de noviembre de 2026.</p>
               <p><TrackedLink href="https://aidca.org/ridca9-civil-y-comercial-esparza-un-nuevo-instrumento-internacional-en-materia-de-ninez-se-incorpora-a-la-republica-argentina/" trackEvent="publication_click" trackSource="flyer_ridca9_ninez_articulo" className="service-card-link" target="_blank" rel="noopener noreferrer">Leer artículo en AIDCA →</TrackedLink></p>
               <p><TrackedLink href="/certificados/cert-publicacion-ridca-9-ninez-haya-1996-2026-11-10.pdf" trackEvent="cta_click" trackSource="flyer_ridca9_ninez_certificado" className="service-card-link" target="_blank" rel="noopener noreferrer">Ver certificado (PDF) →</TrackedLink></p>
             </div>
             <div className="specialty-card flyer-card">
-              <FlyerImage src="/assets/images/flyers/cert-asime-capita-selecta-sustraccion-menores-2026-10-29.webp" alt="Certificado ASIME de María Andrea Esparza: Capita Selecta en Sustracción de Menores, casos complejos, cuestiones avanzadas y estrategias procesales, primera edición, 8 horas, Madrid, 29 de octubre de 2026." width={720} height={545} />
+              <FlyerImage src="/assets/images/flyers/cert-asime-capita-selecta-sustraccion-menores-2026-10-29.webp" thumbnailSrc="/assets/images/flyers/cert-asime-capita-selecta-sustraccion-menores-2026-10-29-480.webp" alt="Certificado ASIME de María Andrea Esparza: Capita Selecta en Sustracción de Menores, casos complejos, cuestiones avanzadas y estrategias procesales, primera edición, 8 horas, Madrid, 29 de octubre de 2026." width={720} height={545} />
               <h3>ASIME: casos complejos de sustracción de menores</h3>
               <p>Capita Selecta en Sustracción de Menores. Casos complejos, cuestiones avanzadas y estrategias procesales (1ª edición). Curso telemático de especialización de ASIME, 8 horas lectivas. Madrid, 29 de octubre de 2026.</p>
               <p><TrackedLink href="/articulos/volver-al-pais-de-origen-con-hijos-traslado-internacional" trackEvent="cta_click" trackSource="flyer_asime_capita_selecta_articulo" className="service-card-link">Leer sobre restitución internacional →</TrackedLink></p>
@@ -257,7 +257,7 @@ export default function HomePage() {
               </p>
             </div>
             <div className="specialty-card flyer-card">
-              <FlyerImage src="/assets/images/flyers/divorcio-diplomatico.webp" alt="¿Divorcio de un diplomático? Divorcio en el exterior o en Argentina, reconocimiento de la sentencia extranjera, traslados y situación migratoria, y protección de los hijos." width={853} height={1280} />
+              <FlyerImage src="/assets/images/flyers/divorcio-diplomatico.webp" thumbnailSrc="/assets/images/flyers/divorcio-diplomatico-480.webp" alt="¿Divorcio de un diplomático? Divorcio en el exterior o en Argentina, reconocimiento de la sentencia extranjera, traslados y situación migratoria, y protección de los hijos." width={853} height={1280} />
               <h3>¿Divorcio de un diplomático?</h3>
               <p>Divorcio en el exterior o en Argentina, reconocimiento e inscripción de la sentencia extranjera, traslados y residencia, y la protección de los hijos en una vida internacional.</p>
               <p>
