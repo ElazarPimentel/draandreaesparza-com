@@ -7,9 +7,9 @@ import TrackedLink from '@/components/TrackedLink'
 const CANONICAL = 'https://draandreaesparza.com/articulos/que-es-una-perimetral'
 
 export const metadata: Metadata = {
-  title: '¿Qué es una Perimetral y Cómo Funciona en Argentina? | Dra. Esparza',
+  title: 'Perimetral en Argentina: qué es y qué prohíbe | Dra. Esparza',
   description:
-    'Qué es una medida perimetral en Argentina: qué prohíbe exactamente, a quién protege, qué ley la regula (Ley 26.485), qué pasa si se incumple y qué NO es. Explicado en lenguaje simple.',
+    'Conozca qué significa una perimetral en Argentina, cuándo limita el acercamiento o el contacto y qué hacer si necesita pedirla o recibió una orden.',
   keywords:
     'que es una perimetral, que es una medida perimetral, perimetral que es, que significa perimetral, orden de restricción qué es, restricción perimetral significado, perimetral argentina, Ley 26485',
   robots: { index: true, follow: true },
@@ -379,7 +379,7 @@ export default function Page() {
               de 25 años de experiencia. Directora Adjunta del Instituto de Derecho Internacional
               Privado.
             </p>
-            <a href="/#contact" className="contact-btn">Contactar</a>
+            <TrackedLink href="/#contact" className="contact-btn" trackEvent="cta_click" trackSource="perimetral_definicion_consulta">Consultar sobre una medida perimetral</TrackedLink>
           </div>
 
           <div className="article-service-links">

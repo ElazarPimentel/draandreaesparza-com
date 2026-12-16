@@ -323,7 +323,7 @@ export default function Page() {
               de 25 años de experiencia. Directora Adjunta del Instituto de Derecho Internacional
               Privado.
             </p>
-            <a href="/#contact" className="contact-btn">Contactar</a>
+            <TrackedLink href="/#contact" className="contact-btn" trackEvent="cta_click" trackSource="perimetral_solicitud_consulta">Consultar sobre cómo pedir una perimetral</TrackedLink>
           </div>
 
           <div className="article-service-links">
