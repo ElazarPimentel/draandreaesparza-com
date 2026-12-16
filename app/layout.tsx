@@ -45,17 +45,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
           })(window,document,'script','dataLayer','GTM-T89DRSWW');
         `}</Script>
-        {/* GA4 */}
-        <Script
-          src="https://www.googletagmanager.com/gtag/js?id=G-96WW8CDVWG"
-          strategy="lazyOnload"
-        />
-        <Script id="ga4" strategy="lazyOnload">{`
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-          gtag('config', 'G-96WW8CDVWG');
-        `}</Script>
       </head>
       <body>
         {/* GTM noscript */}

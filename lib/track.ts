@@ -11,13 +11,10 @@ declare global {
  * 1. A GTM-style `{ event, ...props }` push, for any container tag that listens
  *    for it. Nothing in GTM-T89DRSWW currently does, which is why GA4 recorded
  *    zero `whatsapp_click` events for 90 days despite the pushes happening.
- * 2. A gtag-style push, which GA4 consumes directly with no container config.
+ * 2. A gtag-style push for the Google tag loaded by the GTM container.
  *
- * The gtag shim is defined here rather than relied upon from the GA4 snippet in
- * `app/layout.tsx`: that snippet is `lazyOnload`, so `window.gtag` does not
- * exist yet for a click in the first seconds. Both shims push to the same
- * `dataLayer` (initialised `beforeInteractive`), so events queued early are
- * replayed once GA4 loads.
+ * Initialize the shim on an early click so it can queue commands before GTM
+ * loads. Both event formats use the same data layer.
  */
 export function track(eventName: string, properties: Record<string, string>) {
   if (typeof window === 'undefined') return
