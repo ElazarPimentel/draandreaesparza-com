@@ -11,7 +11,7 @@ declare global {
  * 1. A GTM-style `{ event, ...props }` push, for any container tag that listens
  *    for it. Nothing in GTM-T89DRSWW currently does, which is why GA4 recorded
  *    zero `whatsapp_click` events for 90 days despite the pushes happening.
- * 2. A gtag-style push for the Google tag loaded by the GTM container.
+ * 2. A gtag-style push for the directly configured GA4 Google tag.
  *
  * Initialize the shim on an early click so it can queue commands before GTM
  * loads. Both event formats use the same data layer.
