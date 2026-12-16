@@ -298,7 +298,7 @@ export default function Page() {
               de 25 años de experiencia. Directora Adjunta del Instituto de Derecho Internacional
               Privado.
             </p>
-            <a href="/#contact" className="contact-btn">Contactar</a>
+            <TrackedLink href="/#contact" className="contact-btn" trackEvent="cta_click" trackSource="cuidado_unilateral_consulta">Consultar sobre cuidado personal unilateral</TrackedLink>
           </div>
 
           <div className="article-service-links">
