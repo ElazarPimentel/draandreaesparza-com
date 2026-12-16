@@ -4,6 +4,7 @@ import ExpandableCard from '@/components/ExpandableCard'
 import TrackedLink from '@/components/TrackedLink'
 import JsonLd from '@/components/JsonLd'
 import FlyerImage from '@/components/FlyerImage'
+import OfficeMap from '@/components/OfficeMap'
 
 export const metadata: Metadata = {
   title:
@@ -994,16 +995,7 @@ export default function HomePage() {
               >
                 Ver en Google Maps
               </TrackedLink>
-              <div className="contact-map-embed">
-                <iframe
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3284.1282135637684!2d-58.38949192347668!3d-34.60091925735189!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bccb9af98c8873%3A0x606d2ea88931f07f!2sDra%20Andrea%20Esparza!5e0!3m2!1sen!2sar!4v1770860983977!5m2!1sen!2sar"
-                  className="map-iframe"
-                  allowFullScreen
-                  loading="lazy"
-                  referrerPolicy="no-referrer-when-downgrade"
-                  title="Mapa del Estudio Jurídico Dra. Andrea Esparza"
-                />
-              </div>
+              <OfficeMap src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3284.1282135637684!2d-58.38949192347668!3d-34.60091925735189!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bccb9af98c8873%3A0x606d2ea88931f07f!2sDra%20Andrea%20Esparza!5e0!3m2!1sen!2sar!4v1770860983977!5m2!1sen!2sar" />
             </div>
           </div>
         </div>

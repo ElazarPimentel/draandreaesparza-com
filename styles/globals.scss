@@ -969,6 +969,18 @@ body.modal-open {
   text-decoration: underline;
 }
 
+.contact-map-toggle {
+  display: block;
+  margin-bottom: 1rem;
+  padding: 0.6rem 0.85rem;
+  border: 1px solid var(--accent);
+  border-radius: 8px;
+  font: inherit;
+  color: var(--primary);
+  background: var(--bg-light);
+  cursor: pointer;
+}
+
 .contact-map-embed {
   border: 1px solid var(--border);
   border-radius: 12px;
