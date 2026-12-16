@@ -46,7 +46,7 @@ const articleSchema = {
     'Guía práctica para solicitar una medida perimetral u orden de restricción de acercamiento en Argentina: dónde denunciar, qué pruebas presentar, cuánto tarda el juez y cómo verificar si existe una medida vigente.',
   image: 'https://draandreaesparza.com/assets/images/og-article-default.jpg',
   datePublished: '2026-08-15',
-  dateModified: '2026-08-15',
+  dateModified: '2026-12-16',
   author: {
     '@type': 'Person',
     name: 'Maria Andrea Esparza',
@@ -188,11 +188,19 @@ export default function Page() {
             </li>
           </ul>
 
-          <h2>Qué pruebas conviene llevar</h2>
+          <h2>¿Se puede pedir una perimetral sin pruebas?</h2>
           <p>
-            La ley no exige prueba acabada para dictar una medida urgente: alcanza con un{' '}
-            <strong>relato verosímil</strong> de los hechos y del riesgo. Pero todo elemento suma
-            fuerza al pedido:
+            Sí. Puede denunciar y pedir una medida urgente aunque no tenga capturas, certificados
+            médicos ni testigos. Al denunciar, explique qué pasó, cuándo y por qué teme que vuelva
+            a ocurrir. El juzgado evalúa el riesgo y decide qué medida corresponde.
+          </p>
+          <p>
+            En los casos comprendidos por la{' '}
+            <TrackedLink href="https://www.argentina.gob.ar/normativa/nacional/152155/actualizacion" trackEvent="cta_click" trackSource="perimetral_ley_26485">
+              Ley 26.485
+            </TrackedLink>, los artículos 26, 30 y 31 prevén medidas urgentes y permiten valorar
+            distintos tipos de prueba. Si ya tiene alguno de estos elementos y puede aportarlo
+            sin exponerse, llévelo al denunciar:
           </p>
           <ul>
             <li>Mensajes, audios y correos amenazantes; capturas de pantalla de redes sociales</li>
