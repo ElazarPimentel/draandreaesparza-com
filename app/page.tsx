@@ -956,7 +956,7 @@ export default function HomePage() {
               <div className="contact-item">
                 <div className="contact-icon">✉️</div>
                 <strong>Email</strong>
-                <a href="mailto:estudiomaesparza@gmail.com">estudiomaesparza@gmail.com</a>
+                <TrackedLink href="mailto:estudiomaesparza@gmail.com" trackEvent="email_click" trackSource="contact_section">estudiomaesparza@gmail.com</TrackedLink>
               </div>
               <div className="contact-item">
                 <div className="contact-icon">💬</div>
@@ -970,6 +970,11 @@ export default function HomePage() {
                 >
                   +54 9 11 5561-7919
                 </TrackedLink>
+              </div>
+              <div className="contact-item">
+                <div className="contact-icon" aria-hidden="true">☎</div>
+                <strong>Teléfono</strong>
+                <TrackedLink href="tel:+5491155617919" trackEvent="phone_click" trackSource="contact_section">Llamar al +54 9 11 5561-7919</TrackedLink>
               </div>
               <div className="contact-item">
                 <div className="contact-icon">💼</div>
