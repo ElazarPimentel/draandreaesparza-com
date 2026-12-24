@@ -16,7 +16,7 @@ export default function Footer() {
           rel="noopener noreferrer"
           className="site-signature"
         >
-          Diseño y desarrollo: ElazarPimentel.com
+          Diseño y Desarrollo: ElazarPimentel.com
         </TrackedLink>
       </div>
     </footer>

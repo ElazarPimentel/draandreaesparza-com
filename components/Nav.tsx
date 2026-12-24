@@ -16,7 +16,9 @@ export default function Nav() {
           </div>
           <button
             className="mobile-menu-toggle"
-            aria-label="Toggle menu"
+            aria-label={isOpen ? 'Cerrar menú' : 'Abrir menú'}
+            aria-expanded={isOpen}
+            aria-controls="main-menu"
             onClick={() => setIsOpen(o => !o)}
           >
             <span className={`hamburger${isOpen ? ' open' : ''}`}>
@@ -25,7 +27,7 @@ export default function Nav() {
               <span />
             </span>
           </button>
-          <ul className={`nav-menu${isOpen ? ' mobile-open' : ''}`}>
+          <ul id="main-menu" className={`nav-menu${isOpen ? ' mobile-open' : ''}`}>
             <li><a href="#home" onClick={close}>Inicio</a></li>
             <li><a href="#about" onClick={close}>Acerca de</a></li>
             <li><a href="#specialties" onClick={close}>Especialidades</a></li>

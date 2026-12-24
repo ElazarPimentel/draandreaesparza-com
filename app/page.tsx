@@ -8,7 +8,6 @@ import {
   FileText,
   Globe,
   GraduationCap,
-  Heart,
   House,
   Landmark,
   Mail,
@@ -208,6 +207,21 @@ const websiteSchema = {
   name: 'Dra. Andrea Esparza - Estudio Jurídico',
   url: 'https://draandreaesparza.com',
   description: 'Estudio jurídico especializado en derecho de familia, adopción, sucesiones y derecho internacional privado en Buenos Aires, Argentina',
+}
+
+function PublicationActions({ article, pdf }: { article: string; pdf?: string }) {
+  return (
+    <div className="publication-actions">
+      <TrackedLink href={article} trackEvent="publication_click" trackSource="homepage_read_article" className="read-btn">
+        <BookOpen aria-hidden="true" /> Leer artículo
+      </TrackedLink>
+      {pdf && (
+        <TrackedLink href={pdf} trackEvent="publication_click" trackSource="homepage_download_pdf" className="download-btn" download>
+          <Download aria-hidden="true" /> Descargar PDF
+        </TrackedLink>
+      )}
+    </div>
+  )
 }
 
 export default function HomePage() {
@@ -508,7 +522,7 @@ export default function HomePage() {
               </div>
               <div className="specialty-card">
                 <div className="card-icon"><CalendarDays aria-hidden="true" /></div>
-                <h3>Próxima disertación &mdash; 15 de mayo de 2026</h3>
+                <h3>Disertación &mdash; 15 de mayo de 2026</h3>
                 <h4>Responsabilidad Parental Transfronteriza a la luz de la Convención de La Haya de 1996</h4>
                 <p>Colegio de Abogados de La Matanza (CALM). Organizan: Instituto de Derecho Internacional Privado, de la Integración y Mercosur e Instituto de Derecho de Familia, Niñez y Adolescencia. Modalidad híbrida (presencial en Entre Ríos 2942 PB, San Justo &middot; vía Zoom). Viernes 14:30 hs.</p>
                 <p>
@@ -704,7 +718,7 @@ export default function HomePage() {
               <cite>— Cliente de Cuidado Personal</cite>
             </blockquote>
             <blockquote className="testimonial">
-              <p>&ldquo;Hola Andrea, ¿cómo estás? La verdad, no tengo palabras para agradecerte todo lo que hiciste por mi bebé y por mí. Voy a estar agradecido siempre con tu trabajo y, sobre todo, con la paciencia que me tenés. Sé que esto aún no terminó, pero el poder abrazarla ya me devolvió el alma al cuerpo. Sos una excelente profesional. Gracias, gracias, gracias <Heart aria-hidden="true" />&rdquo;</p>
+              <p>&ldquo;Hola Andrea, ¿cómo estás? La verdad, no tengo palabras para agradecerte todo lo que hiciste por mi bebé y por mí. Voy a estar agradecido siempre con tu trabajo y, sobre todo, con la paciencia que me tenés. Sé que esto aún no terminó, pero el poder abrazarla ya me devolvió el alma al cuerpo. Sos una excelente profesional. Gracias, gracias, gracias ❤️❤️❤️&rdquo;</p>
               <cite>— L.M.</cite>
             </blockquote>
           </div>
@@ -724,10 +738,8 @@ export default function HomePage() {
               <h4>Revisando Ciertos Conceptos Vinculados a la Niñez y Adolescencia en el DIP</h4>
               <p>Análisis profundo de los conceptos de residencia habitual y centro de vida en el derecho internacional privado aplicado a niñez y adolescencia.</p>
               <div className="publication-meta"><span>Mayo 2025</span><span>•</span><span>DIP y Niñez</span></div>
-              <div className="publication-actions">
-                <TrackedLink href="/articulos/conceptos-ninez-adolescencia-dip" trackEvent="publication_click" trackSource="homepage_read_article" className="read-btn"><BookOpen aria-hidden="true" /> Leer artículo</TrackedLink>
-                <TrackedLink href="/articulos/revisando-conceptos-ninez-adolescencia-dip.pdf" trackEvent="publication_click" trackSource="homepage_download_pdf" className="download-btn" download><Download aria-hidden="true" /> PDF</TrackedLink>
-              </div>
+              <PublicationActions article="/articulos/conceptos-ninez-adolescencia-dip"
+                pdf="/articulos/revisando-conceptos-ninez-adolescencia-dip.pdf" />
             </div>
             <div className="publication-card">
               <div className="publication-icon"><FileText aria-hidden="true" /></div>
@@ -735,10 +747,8 @@ export default function HomePage() {
               <h4>Filiación, Técnicas de Reproducción Humana Asistida y Subrogación de Vientres</h4>
               <p>Dilemas bioéticos y jurídicos de la reproducción asistida y maternidad subrogada en el derecho internacional privado.</p>
               <div className="publication-meta"><span>Agosto 2022</span><span>•</span><span>Bioética y DIP</span></div>
-              <div className="publication-actions">
-                <TrackedLink href="/articulos/bioetica-reproduccion-asistida-subrogacion-vientres" trackEvent="publication_click" trackSource="homepage_read_article" className="read-btn"><BookOpen aria-hidden="true" /> Leer artículo</TrackedLink>
-                <TrackedLink href="/articulos/trabajo-bioetica.pdf" trackEvent="publication_click" trackSource="homepage_download_pdf" className="download-btn" download><Download aria-hidden="true" /> PDF</TrackedLink>
-              </div>
+              <PublicationActions article="/articulos/bioetica-reproduccion-asistida-subrogacion-vientres"
+                pdf="/articulos/trabajo-bioetica.pdf" />
             </div>
             <div className="publication-card">
               <div className="publication-icon"><FileText aria-hidden="true" /></div>
@@ -746,10 +756,8 @@ export default function HomePage() {
               <h4>Finanzas en el Derecho Musulmán</h4>
               <p>Análisis de las finanzas islámicas, sus principios basados en la Sharía y los contratos compatibles con el derecho musulmán.</p>
               <div className="publication-meta"><span>Octubre 2023</span><span>•</span><span>Derecho Comparado</span></div>
-              <div className="publication-actions">
-                <TrackedLink href="/articulos/finanzas-islamicas-derecho-musulman" trackEvent="publication_click" trackSource="homepage_read_article" className="read-btn"><BookOpen aria-hidden="true" /> Leer artículo</TrackedLink>
-                <TrackedLink href="/articulos/trabajo-finanzas-islamicas-para-el-dial.pdf" trackEvent="publication_click" trackSource="homepage_download_pdf" className="download-btn" download><Download aria-hidden="true" /> PDF</TrackedLink>
-              </div>
+              <PublicationActions article="/articulos/finanzas-islamicas-derecho-musulman"
+                pdf="/articulos/trabajo-finanzas-islamicas-para-el-dial.pdf" />
             </div>
             <div className="publication-card">
               <div className="publication-icon"><FileText aria-hidden="true" /></div>
@@ -757,10 +765,8 @@ export default function HomePage() {
               <h4>Identidad de Género: Una Mirada Esperanzadora</h4>
               <p>Comentario sobre un fallo innovador de cambio de prenombre sin modificar género, analizando capacidad progresiva.</p>
               <div className="publication-meta"><span>Diciembre 2021</span><span>•</span><span>Derechos del Niño</span></div>
-              <div className="publication-actions">
-                <TrackedLink href="/articulos/identidad-de-genero-analisis-fallo" trackEvent="publication_click" trackSource="homepage_read_article" className="read-btn"><BookOpen aria-hidden="true" /> Leer artículo</TrackedLink>
-                <TrackedLink href="/articulos/comentario-a-fallo-sobre-identidad-de-genero.pdf" trackEvent="publication_click" trackSource="homepage_download_pdf" className="download-btn" download><Download aria-hidden="true" /> PDF</TrackedLink>
-              </div>
+              <PublicationActions article="/articulos/identidad-de-genero-analisis-fallo"
+                pdf="/articulos/comentario-a-fallo-sobre-identidad-de-genero.pdf" />
             </div>
             <div className="publication-card">
               <div className="publication-icon"><FileText aria-hidden="true" /></div>
@@ -768,10 +774,8 @@ export default function HomePage() {
               <h4>Historia del Derecho Musulmán y Sustracción de Menores</h4>
               <p>Caso Shaban-Arias Uriburu: análisis de sustracción internacional con elementos de derecho islámico.</p>
               <div className="publication-meta"><span>Noviembre 2007</span><span>•</span><span>DIP y Derecho Islámico</span></div>
-              <div className="publication-actions">
-                <TrackedLink href="/articulos/historia-derecho-musulman-sustraccion-menores" trackEvent="publication_click" trackSource="homepage_read_article" className="read-btn"><BookOpen aria-hidden="true" /> Leer artículo</TrackedLink>
-                <TrackedLink href="/articulos/historia-del-derecho-musulm-n-caso-sustracci-n-internacional-de-menores-shaban-arias-uriburu.pdf" trackEvent="publication_click" trackSource="homepage_download_pdf" className="download-btn" download><Download aria-hidden="true" /> PDF</TrackedLink>
-              </div>
+              <PublicationActions article="/articulos/historia-derecho-musulman-sustraccion-menores"
+                pdf="/articulos/historia-del-derecho-musulm-n-caso-sustracci-n-internacional-de-menores-shaban-arias-uriburu.pdf" />
             </div>
             <div className="publication-card">
               <div className="publication-icon"><FileText aria-hidden="true" /></div>
@@ -779,10 +783,8 @@ export default function HomePage() {
               <h4>Interés Superior del Niño vs. Tratados Internacionales</h4>
               <p>Análisis del conflicto entre el principio del interés superior del niño y obligaciones de tratados internacionales.</p>
               <div className="publication-meta"><span>Marzo 2015</span><span>•</span><span>Revista Panamá</span></div>
-              <div className="publication-actions">
-                <TrackedLink href="/articulos/interes-superior-nino-tratados-internacionales" trackEvent="publication_click" trackSource="homepage_read_article" className="read-btn"><BookOpen aria-hidden="true" /> Leer artículo</TrackedLink>
-                <TrackedLink href="/articulos/interes-superior-del-nino-vs-cumplimiento-de-tratados-internacionales-revista-panama.pdf" trackEvent="publication_click" trackSource="homepage_download_pdf" className="download-btn" download><Download aria-hidden="true" /> PDF</TrackedLink>
-              </div>
+              <PublicationActions article="/articulos/interes-superior-nino-tratados-internacionales"
+                pdf="/articulos/interes-superior-del-nino-vs-cumplimiento-de-tratados-internacionales-revista-panama.pdf" />
             </div>
             <div className="publication-card">
               <div className="publication-icon"><FileText aria-hidden="true" /></div>
@@ -790,10 +792,7 @@ export default function HomePage() {
               <h4>Problemas del DIP en Divorcio Internacional</h4>
               <p>Análisis de jurisdicción, ley aplicable y reconocimiento de sentencias extranjeras en casos de divorcio.</p>
               <div className="publication-meta"><span>Noviembre 2007</span><span>•</span><span>DIP</span></div>
-              <div className="publication-actions">
-                <TrackedLink href="/articulos/analisis-problemas-dip-divorcio-internacional" trackEvent="publication_click" trackSource="homepage_read_article" className="read-btn"><BookOpen aria-hidden="true" /> Leer artículo</TrackedLink>
-                <TrackedLink href="/articulos/analisis-de-los-problemas-generales-del-derecho-internacional-privado-vinculados-a-un-divorcio-de.pdf" trackEvent="publication_click" trackSource="homepage_download_pdf" className="download-btn" download><Download aria-hidden="true" /> PDF</TrackedLink>
-              </div>
+              <PublicationActions article="/articulos/analisis-problemas-dip-divorcio-internacional" />
             </div>
           </div>
 
@@ -816,9 +815,7 @@ export default function HomePage() {
               <h4>Filiación, técnicas de reproducción humana asistida y subrogación de vientres</h4>
               <p>Dilemas bioéticos en el derecho internacional privado.</p>
               <div className="publication-meta"><span>Diciembre 2022</span><span>•</span><span>RIDCA Nº 2</span></div>
-              <div className="publication-actions">
-                <TrackedLink href="/articulos/filiacion-reproduccion-asistida-subrogacion-dip" trackEvent="publication_click" trackSource="homepage_read_article" className="read-btn"><BookOpen aria-hidden="true" /> Leer artículo</TrackedLink>
-              </div>
+              <PublicationActions article="/articulos/filiacion-reproduccion-asistida-subrogacion-dip" />
             </div>
             <div className="publication-card">
               <div className="publication-icon"><FileText aria-hidden="true" /></div>
@@ -826,9 +823,7 @@ export default function HomePage() {
               <h4>Finanzas en el Derecho Musulmán. Un viaje en el tiempo</h4>
               <p>Principios y contratos del comercio islámico.</p>
               <div className="publication-meta"><span>Julio 2023</span><span>•</span><span>RIDCA Nº 3</span></div>
-              <div className="publication-actions">
-                <TrackedLink href="/articulos/finanzas-derecho-musulman-ridca" trackEvent="publication_click" trackSource="homepage_read_article" className="read-btn"><BookOpen aria-hidden="true" /> Leer artículo</TrackedLink>
-              </div>
+              <PublicationActions article="/articulos/finanzas-derecho-musulman-ridca" />
             </div>
             <div className="publication-card">
               <div className="publication-icon"><FileText aria-hidden="true" /></div>
@@ -836,9 +831,7 @@ export default function HomePage() {
               <h4>Protección internacional de los adultos mayores</h4>
               <p>Marcos convencionales interamericanos y europeos.</p>
               <div className="publication-meta"><span>Diciembre 2023</span><span>•</span><span>RIDCA Nº 4</span></div>
-              <div className="publication-actions">
-                <TrackedLink href="/articulos/proteccion-internacional-adultos-mayores" trackEvent="publication_click" trackSource="homepage_read_article" className="read-btn"><BookOpen aria-hidden="true" /> Leer artículo</TrackedLink>
-              </div>
+              <PublicationActions article="/articulos/proteccion-internacional-adultos-mayores" />
             </div>
             <div className="publication-card">
               <div className="publication-icon"><FileText aria-hidden="true" /></div>
@@ -846,9 +839,7 @@ export default function HomePage() {
               <h4>Análisis de un fallo sobre identidad de género</h4>
               <p>Una mirada esperanzadora sobre autodeterminación.</p>
               <div className="publication-meta"><span>Julio 2024</span><span>•</span><span>RIDCA Nº 5</span></div>
-              <div className="publication-actions">
-                <TrackedLink href="/articulos/identidad-genero-fallo-ridca" trackEvent="publication_click" trackSource="homepage_read_article" className="read-btn"><BookOpen aria-hidden="true" /> Leer artículo</TrackedLink>
-              </div>
+              <PublicationActions article="/articulos/identidad-genero-fallo-ridca" />
             </div>
             <div className="publication-card">
               <div className="publication-icon"><FileText aria-hidden="true" /></div>
@@ -856,9 +847,7 @@ export default function HomePage() {
               <h4>Derecho Internacional Privado del Trabajo</h4>
               <p>Análisis de sentencia del TSJ de Venezuela.</p>
               <div className="publication-meta"><span>Marzo 2025</span><span>•</span><span>RIDCA Nº 7</span></div>
-              <div className="publication-actions">
-                <TrackedLink href="/articulos/dip-trabajo-sentencia-venezuela" trackEvent="publication_click" trackSource="homepage_read_article" className="read-btn"><BookOpen aria-hidden="true" /> Leer artículo</TrackedLink>
-              </div>
+              <PublicationActions article="/articulos/dip-trabajo-sentencia-venezuela" />
             </div>
             <div className="publication-card">
               <div className="publication-icon"><FileText aria-hidden="true" /></div>
@@ -866,9 +855,7 @@ export default function HomePage() {
               <h4>Insolvencia transfronteriza en el derecho europeo</h4>
               <p>Caso INTEREDIL y el TJUE.</p>
               <div className="publication-meta"><span>Diciembre 2025</span><span>•</span><span>RIDCA Nº 8</span></div>
-              <div className="publication-actions">
-                <TrackedLink href="/articulos/insolvencia-transfronteriza-derecho-europeo" trackEvent="publication_click" trackSource="homepage_read_article" className="read-btn"><BookOpen aria-hidden="true" /> Leer artículo</TrackedLink>
-              </div>
+              <PublicationActions article="/articulos/insolvencia-transfronteriza-derecho-europeo" />
             </div>
           </div>
 
@@ -880,9 +867,7 @@ export default function HomePage() {
               <h4>Agencias Especializadas en Ley Islámica</h4>
               <p>Análisis de las agencias y comités de expertos (Sharia boards) en el tráfico financiero islámico, las fatawa y la práctica del opinion shopping.</p>
               <div className="publication-meta"><span>Septiembre 2024</span><span>•</span><span>Revista Internacional Personalidades Jurídicas, Vol. 1</span></div>
-              <div className="publication-actions">
-                <TrackedLink href="/articulos/agencias-especializadas-ley-islamica" trackEvent="publication_click" trackSource="homepage_read_article" className="read-btn"><BookOpen aria-hidden="true" /> Leer artículo</TrackedLink>
-              </div>
+              <PublicationActions article="/articulos/agencias-especializadas-ley-islamica" />
             </div>
             <div className="publication-card">
               <div className="publication-icon"><FileText aria-hidden="true" /></div>

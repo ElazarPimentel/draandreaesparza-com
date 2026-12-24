@@ -1,6 +1,6 @@
 'use client'
 
-import { useState } from 'react'
+import { useId, useState } from 'react'
 
 interface ExpandableCardProps {
   icon: React.ReactNode
@@ -17,6 +17,7 @@ export default function ExpandableCard({
   expanded,
   links,
 }: ExpandableCardProps) {
+  const panelId = useId()
   const [isOpen, setIsOpen] = useState(true)
 
   return (
@@ -27,12 +28,13 @@ export default function ExpandableCard({
       <button
         className="expand-btn"
         aria-expanded={isOpen}
+        aria-controls={panelId}
         aria-label={`${isOpen ? "Ocultar" : "Ver"} normativa aplicable: ${title}`}
         onClick={() => setIsOpen(o => !o)}
       >
         {isOpen ? '−' : '+'}
       </button>
-      {isOpen && <div className="card-expanded">{expanded}</div>}
+      <div id={panelId} className="card-expanded" hidden={!isOpen}>{expanded}</div>
       {links}
     </div>
   )

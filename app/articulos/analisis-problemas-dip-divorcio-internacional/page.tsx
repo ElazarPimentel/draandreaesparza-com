@@ -2,10 +2,8 @@ import { Metadata } from 'next'
 import ArticleNav from '@/components/ArticleNav'
 import Breadcrumb from '@/components/Breadcrumb'
 import JsonLd from '@/components/JsonLd'
-import TrackedLink from '@/components/TrackedLink'
 
 const CANONICAL = 'https://draandreaesparza.com/articulos/analisis-problemas-dip-divorcio-internacional'
-const PDF_URL = '/articulos/analisis-de-los-problemas-generales-del-derecho-internacional-privado-vinculados-a-un-divorcio-de.pdf'
 
 export const metadata: Metadata = {
   title: '¿Un Divorcio en el Extranjero es Válido en Argentina? Reconocimiento | Dra. Esparza',
@@ -96,16 +94,6 @@ export default function Page() {
             <span className="article-author">Dra. Maria Andrea Esparza</span>
             <span className="article-date">7 de Noviembre de 2007</span>
           </div>
-          <TrackedLink
-            href={PDF_URL}
-            trackEvent="publication_click"
-            trackSource="analisis-dip-divorcio-header"
-            className="download-btn"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Descargar PDF
-          </TrackedLink>
         </header>
 
         <div className="article-content">
@@ -304,31 +292,6 @@ export default function Page() {
             </li>
           </ol>
 
-          <div className="article-full-notice">
-            <h3>Artículo Completo Disponible</h3>
-            <p>El artículo completo desarrolla en profundidad:</p>
-            <ul>
-              <li>Análisis pormenorizado de los Tratados de Montevideo</li>
-              <li>Jurisprudencia argentina comparada sobre reconocimiento de divorcios</li>
-              <li>Casos prácticos de problemas de jurisdicción y ley aplicable</li>
-              <li>Análisis de la evolución normativa desde el Código de Vélez hasta el actual</li>
-              <li>Doctrina especializada y bibliografía completa</li>
-            </ul>
-            <p>
-              <strong>Extensión:</strong> 15 páginas &middot; <strong>Formato:</strong> PDF &middot;{' '}
-              <strong>Año:</strong> 2007
-            </p>
-            <TrackedLink
-              href={PDF_URL}
-              trackEvent="publication_click"
-              trackSource="analisis-dip-divorcio-full-notice"
-              className="download-btn"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Descargar artículo completo (PDF)
-            </TrackedLink>
-          </div>
         </div>
 
         <footer className="article-footer">
@@ -339,16 +302,6 @@ export default function Page() {
             <span className="tag">Reconocimiento de Sentencias</span>
           </div>
 
-          <TrackedLink
-            href={PDF_URL}
-            trackEvent="publication_click"
-            trackSource="analisis-dip-divorcio-footer"
-            className="download-btn"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Descargar PDF
-          </TrackedLink>
 
           <div className="author-card">
             <h3>Sobre la autora</h3>
