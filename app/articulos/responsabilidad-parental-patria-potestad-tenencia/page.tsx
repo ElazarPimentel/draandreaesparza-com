@@ -1,3 +1,4 @@
+import { ArrowRight } from 'lucide-react'
 import type { Metadata } from 'next'
 import ArticleNav from '@/components/ArticleNav'
 import Breadcrumb from '@/components/Breadcrumb'
@@ -249,7 +250,7 @@ export default function Page() {
 
           <div className="article-cta-box" style={{ background: '#f4f7fb', padding: '1.25rem 1.5rem', borderLeft: '4px solid #1a365d', margin: '1.5rem 0', borderRadius: '4px' }}>
             <p style={{ margin: '0 0 0.5rem 0' }}>
-              <strong>👉 ¿Buscás información sobre tenencia o cuidado personal?</strong>
+              <strong><ArrowRight aria-hidden="true" size="1em" /> ¿Buscás información sobre tenencia o cuidado personal?</strong>
             </p>
             <p style={{ margin: 0 }}>
               <a href="/servicios/cuidado-personal"><strong>Leé la guía completa de cuidado personal de hijos →</strong></a> (modalidades, criterios judiciales, plazos, acuerdos y consecuencias del cuidado unilateral)

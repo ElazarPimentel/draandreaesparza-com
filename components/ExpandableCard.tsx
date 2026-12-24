@@ -3,7 +3,7 @@
 import { useState } from 'react'
 
 interface ExpandableCardProps {
-  icon: string
+  icon: React.ReactNode
   title: string
   summary: React.ReactNode
   expanded: React.ReactNode
@@ -26,7 +26,8 @@ export default function ExpandableCard({
       {summary}
       <button
         className="expand-btn"
-        aria-label="Ver normativa aplicable"
+        aria-expanded={isOpen}
+        aria-label={`${isOpen ? "Ocultar" : "Ver"} normativa aplicable: ${title}`}
         onClick={() => setIsOpen(o => !o)}
       >
         {isOpen ? '−' : '+'}

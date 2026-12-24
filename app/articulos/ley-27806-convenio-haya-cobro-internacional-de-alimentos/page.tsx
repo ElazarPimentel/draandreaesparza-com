@@ -1,3 +1,4 @@
+import { Globe } from 'lucide-react'
 import type { Metadata } from 'next'
 import ArticleNav from '@/components/ArticleNav'
 import Breadcrumb from '@/components/Breadcrumb'
@@ -164,7 +165,7 @@ export default function Page() {
             simplificar estos reclamos.
           </p>
           <p>
-            <strong>¿Necesitás reclamar alimentos en otro país? Contactame 🌎⚖️</strong>
+            <strong>¿Necesitás reclamar alimentos en otro país? Contactame <Globe aria-hidden="true" size="1em" /></strong>
           </p>
         </div>
 

@@ -1,3 +1,28 @@
+import {
+  Baby,
+  BookOpen,
+  BriefcaseBusiness,
+  CalendarDays,
+  Download,
+  ExternalLink,
+  FileText,
+  Globe,
+  GraduationCap,
+  Heart,
+  House,
+  Landmark,
+  Mail,
+  MapPin,
+  MessageCircle,
+  Newspaper,
+  Phone,
+  Play,
+  Scale,
+  ScrollText,
+  ShieldCheck,
+  UsersRound,
+  Video,
+} from 'lucide-react'
 import type { Metadata } from 'next'
 import Nav from '@/components/Nav'
 import ExpandableCard from '@/components/ExpandableCard'
@@ -246,7 +271,7 @@ export default function HomePage() {
               <p><TrackedLink href="/certificados/cert-asime-capita-selecta-sustraccion-menores-2026-10-29.pdf" trackEvent="cta_click" trackSource="flyer_asime_capita_selecta_certificado" className="service-card-link" target="_blank" rel="noopener noreferrer">Ver certificado (PDF) →</TrackedLink></p>
             </div>
             <div id="en-los-medios" className="specialty-card flyer-card">
-              <div className="publication-icon" aria-hidden="true">📰</div>
+              <div className="publication-icon" aria-hidden="true"><Newspaper aria-hidden="true" /></div>
               <h3>Cuando el maltrato ocurre puertas adentro: cómo proteger a la infancia</h3>
               <p><strong>Andrea Esparza en los medios · Conexión con Vos</strong></p>
               <p>Con la participación de la Dra. Andrea Esparza: señales de alerta, dónde pedir ayuda y protección de los derechos de niñas, niños y adolescentes.</p>
@@ -329,7 +354,7 @@ export default function HomePage() {
             </div>
             <div className="specialty-card flyer-card">
               <h3>Ley 27.806: cobro internacional de alimentos</h3>
-              <p>Argentina ratificó el Convenio de La Haya de 2007 sobre Cobro Internacional de Alimentos. ¿Necesitás reclamar alimentos en otro país? Contactame 🌎⚖️</p>
+              <p>Argentina ratificó el Convenio de La Haya de 2007 sobre Cobro Internacional de Alimentos. ¿Necesitás reclamar alimentos en otro país? Contactame <Globe aria-hidden="true" /></p>
               <p>
                 <TrackedLink href="/articulos/ley-27806-convenio-haya-cobro-internacional-de-alimentos" trackEvent="cta_click" trackSource="flyer_ley_27806_alimentos" className="service-card-link">
                   Leer artículo →
@@ -466,14 +491,14 @@ export default function HomePage() {
             <h3>Formación Continua y Disertaciones</h3>
             <div className="cards-grid">
               <div className="specialty-card">
-                <div className="card-icon">📜</div>
+                <div className="card-icon"><ScrollText aria-hidden="true" /></div>
                 <h3>Certificación — ASIME (España)</h3>
                 <h4>Capita Selecta en Sustracción de Menores. Casos complejos, cuestiones avanzadas y estrategias procesales</h4>
                 <p>Primera edición. Participación con aprovechamiento en el curso telemático de especialización de ASIME, de 8 horas lectivas. Madrid, 29 de octubre de 2026.</p>
                 <p><TrackedLink href="/certificados/cert-asime-capita-selecta-sustraccion-menores-2026-10-29.pdf" trackEvent="cta_click" trackSource="formacion_asime_capita_selecta_pdf" className="service-card-link" target="_blank" rel="noopener noreferrer">Ver certificado (PDF)</TrackedLink></p>
               </div>
               <div className="specialty-card">
-                <div className="card-icon">🎓</div>
+                <div className="card-icon"><GraduationCap aria-hidden="true" /></div>
                 <h3>Docente &mdash; 1 al 22 de octubre de 2026</h3>
                 <h4>Modificaciones al Proceso de Restitución de Menores</h4>
                 <p>Colegio de Abogados de San Isidro (CASI), Área Académica. Organiza: Instituto de Derecho Internacional Privado. Junto a la Dra. Flavia Andrea Medina. Restitución e interés superior del niño, tratados internacionales, Convención Interamericana y soluciones del Código Civil y Comercial. Modalidad virtual, jueves 18:30 a 20:30 hs.</p>
@@ -482,7 +507,7 @@ export default function HomePage() {
                 </p>
               </div>
               <div className="specialty-card">
-                <div className="card-icon">📅</div>
+                <div className="card-icon"><CalendarDays aria-hidden="true" /></div>
                 <h3>Próxima disertación &mdash; 15 de mayo de 2026</h3>
                 <h4>Responsabilidad Parental Transfronteriza a la luz de la Convención de La Haya de 1996</h4>
                 <p>Colegio de Abogados de La Matanza (CALM). Organizan: Instituto de Derecho Internacional Privado, de la Integración y Mercosur e Instituto de Derecho de Familia, Niñez y Adolescencia. Modalidad híbrida (presencial en Entre Ríos 2942 PB, San Justo &middot; vía Zoom). Viernes 14:30 hs.</p>
@@ -493,13 +518,13 @@ export default function HomePage() {
                 </p>
               </div>
               <div className="specialty-card">
-                <div className="card-icon">🎓</div>
+                <div className="card-icon"><GraduationCap aria-hidden="true" /></div>
                 <h3>Docente</h3>
                 <h4>Responsabilidad Parental Transfronteriza</h4>
                 <p>Colegio de Abogados de la Prov. de Buenos Aires y Fundación CIJUSO. Capacitación dictada en marzo 2026.</p>
               </div>
               <div className="specialty-card">
-                <div className="card-icon">📜</div>
+                <div className="card-icon"><ScrollText aria-hidden="true" /></div>
                 <h3>Certificación — ASIME (España)</h3>
                 <h4>Sustracción Internacional de Menores. Novedades del Derecho Nacional e Internacional (5ª Edición)</h4>
                 <p>Curso telemático de 20 horas lectivas de la Asociación de Profesionales contra la Sustracción Internacional de Menores de España. Madrid, 28 de mayo de 2026.</p>
@@ -508,13 +533,13 @@ export default function HomePage() {
                 </p>
               </div>
               <div className="specialty-card">
-                <div className="card-icon">📜</div>
+                <div className="card-icon"><ScrollText aria-hidden="true" /></div>
                 <h3>Certificación — Elevify</h3>
                 <h4>Fundamentos del Derecho Islámico Relevantes para Disputas Familiares</h4>
                 <p>Curso de derecho islámico, capítulo 2. Conforme a la Ley de Educación Nacional N° 26.206.</p>
               </div>
               <div className="specialty-card">
-                <div className="card-icon">📜</div>
+                <div className="card-icon"><ScrollText aria-hidden="true" /></div>
                 <h3>Certificación — Elevify</h3>
                 <h4>DIP: Reconocimiento y Ejecución de Matrimonios Religiosos Extranjeros</h4>
                 <p>Curso de derecho islámico, capítulo 3. Conforme a la Ley de Educación Nacional N° 26.206.</p>
@@ -530,7 +555,7 @@ export default function HomePage() {
           <h2>Áreas de Especialización</h2>
           <div className="cards-grid">
             <ExpandableCard
-              icon="👪"
+              icon={<UsersRound aria-hidden="true" />}
               title="Derecho de Familia - Divorcios y Alimentos"
               summary={<p>Divorcios, juicio por alimentos, cuidado personal unilateral, patria potestad, adopción, régimen de parentalidad, compensación económica, violencia familiar, violencia doméstica, orden de protección, hogar de niños y todas las cuestiones de derecho de familia en Argentina.</p>}
               expanded={
@@ -557,7 +582,7 @@ export default function HomePage() {
               }
             />
             <ExpandableCard
-              icon="⚖️"
+              icon={<Scale aria-hidden="true" />}
               title="Sucesiones y Testamentos"
               summary={<p>Testamentos, herencias, partición de bienes hereditarios, sucesión intestada, legítima hereditaria y asesoramiento integral en materia sucesoria en Argentina.</p>}
               expanded={
@@ -573,7 +598,7 @@ export default function HomePage() {
               links={<p><a href="/servicios/sucesiones" className="service-card-link">Ver servicio completo</a></p>}
             />
             <ExpandableCard
-              icon="🌐"
+              icon={<Globe aria-hidden="true" />}
               title="Restitución internacional de menores en Argentina"
               summary={<p>¿Tu hijo fue trasladado a otro país sin tu consentimiento? ¿Viajó al extranjero y no regresó?</p>}
               expanded={
@@ -604,43 +629,43 @@ export default function HomePage() {
           <h2>Consultas Frecuentes</h2>
           <div className="cards-grid">
             <div className="specialty-card">
-              <div className="card-icon">💼</div>
+              <div className="card-icon"><BriefcaseBusiness aria-hidden="true" /></div>
               <h3>Abogado de Divorcio Express en Buenos Aires</h3>
               <p>Atención en divorcio de mutuo acuerdo o contencioso, con foco en tiempos del trámite, bienes, vivienda, cuidado personal y cuota alimentaria.</p>
               <p><a href="/servicios/divorcios-buenos-aires" className="service-card-link">Ir al servicio de divorcios</a></p>
             </div>
             <div className="specialty-card">
-              <div className="card-icon">🏛️</div>
+              <div className="card-icon"><Landmark aria-hidden="true" /></div>
               <h3>Cómo Hacer una Sucesión sin Testamento</h3>
               <p>Asesoramiento en declaratoria de herederos, inventario, partición e inscripción de inmuebles y automotores en el proceso sucesorio.</p>
               <p><a href="/servicios/sucesiones" className="service-card-link">Ir al servicio de sucesiones</a></p>
             </div>
             <div className="specialty-card">
-              <div className="card-icon">👶</div>
+              <div className="card-icon"><Baby aria-hidden="true" /></div>
               <h3>Demanda de Alimentos para Hijos</h3>
               <p>Inicio de juicio de alimentos, alimentos provisorios, ejecución por incumplimiento y actualización de cuota según cada situación familiar.</p>
               <p><a href="/servicios/alimentos" className="service-card-link">Ir al servicio de alimentos</a></p>
             </div>
             <div className="specialty-card">
-              <div className="card-icon">👨‍👩‍👧</div>
+              <div className="card-icon"><UsersRound aria-hidden="true" /></div>
               <h3>Cuidado Personal y Régimen de Comunicación</h3>
               <p>Intervención en cuidado personal unilateral o compartido, acuerdos parentales y régimen de comunicación con perspectiva de niñez.</p>
               <p><a href="/servicios/cuidado-personal" className="service-card-link">Ir al servicio de cuidado personal</a></p>
             </div>
             <div className="specialty-card">
-              <div className="card-icon">🛡️</div>
+              <div className="card-icon"><ShieldCheck aria-hidden="true" /></div>
               <h3>Orden de Protección por Violencia Familiar</h3>
               <p>Medidas perimetrales, exclusión del hogar, denuncia en OVD y defensa de derechos en situaciones de violencia familiar.</p>
               <p><a href="/servicios/violencia-familiar" className="service-card-link">Ir al servicio de violencia familiar</a></p>
             </div>
             <div className="specialty-card">
-              <div className="card-icon">🏠</div>
+              <div className="card-icon"><House aria-hidden="true" /></div>
               <h3>Medida de Protección Excepcional y Control de Legalidad</h3>
               <p>Asesoramiento cuando un hijo fue separado por una medida excepcional. Coordinación con CDNNyA, Defensoría Zonal y plan de egreso.</p>
               <p><a href="/servicios/medida-proteccion-excepcional" className="service-card-link">Ir al servicio de medida excepcional</a></p>
             </div>
             <div className="specialty-card">
-              <div className="card-icon">🌐</div>
+              <div className="card-icon"><Globe aria-hidden="true" /></div>
               <h3>Divorcio o Herencia con Elementos Internacionales</h3>
               <p>Divorcios internacionales, sucesiones con bienes en el exterior, alimentos transfronterizos y coordinación entre jurisdicciones.</p>
               <p><a href="/servicios/derecho-familia-internacional" className="service-card-link">Ir al servicio internacional</a></p>
@@ -679,7 +704,7 @@ export default function HomePage() {
               <cite>— Cliente de Cuidado Personal</cite>
             </blockquote>
             <blockquote className="testimonial">
-              <p>&ldquo;Hola Andrea, ¿cómo estás? La verdad, no tengo palabras para agradecerte todo lo que hiciste por mi bebé y por mí. Voy a estar agradecido siempre con tu trabajo y, sobre todo, con la paciencia que me tenés. Sé que esto aún no terminó, pero el poder abrazarla ya me devolvió el alma al cuerpo. Sos una excelente profesional. Gracias, gracias, gracias ❤️❤️❤️&rdquo;</p>
+              <p>&ldquo;Hola Andrea, ¿cómo estás? La verdad, no tengo palabras para agradecerte todo lo que hiciste por mi bebé y por mí. Voy a estar agradecido siempre con tu trabajo y, sobre todo, con la paciencia que me tenés. Sé que esto aún no terminó, pero el poder abrazarla ya me devolvió el alma al cuerpo. Sos una excelente profesional. Gracias, gracias, gracias <Heart aria-hidden="true" />&rdquo;</p>
               <cite>— L.M.</cite>
             </blockquote>
           </div>
@@ -694,80 +719,80 @@ export default function HomePage() {
           <h3 className="section-subtitle">Artículos y Análisis Jurídicos</h3>
           <div className="publications-grid">
             <div className="publication-card">
-              <div className="publication-icon">📄</div>
+              <div className="publication-icon"><FileText aria-hidden="true" /></div>
               <h3>Artículo Académico</h3>
               <h4>Revisando Ciertos Conceptos Vinculados a la Niñez y Adolescencia en el DIP</h4>
               <p>Análisis profundo de los conceptos de residencia habitual y centro de vida en el derecho internacional privado aplicado a niñez y adolescencia.</p>
               <div className="publication-meta"><span>Mayo 2025</span><span>•</span><span>DIP y Niñez</span></div>
               <div className="publication-actions">
-                <TrackedLink href="/articulos/conceptos-ninez-adolescencia-dip" trackEvent="publication_click" trackSource="homepage_read_article" className="read-btn">📖 Leer artículo</TrackedLink>
-                <TrackedLink href="/articulos/revisando-conceptos-ninez-adolescencia-dip.pdf" trackEvent="publication_click" trackSource="homepage_download_pdf" className="download-btn" download>📥 PDF</TrackedLink>
+                <TrackedLink href="/articulos/conceptos-ninez-adolescencia-dip" trackEvent="publication_click" trackSource="homepage_read_article" className="read-btn"><BookOpen aria-hidden="true" /> Leer artículo</TrackedLink>
+                <TrackedLink href="/articulos/revisando-conceptos-ninez-adolescencia-dip.pdf" trackEvent="publication_click" trackSource="homepage_download_pdf" className="download-btn" download><Download aria-hidden="true" /> PDF</TrackedLink>
               </div>
             </div>
             <div className="publication-card">
-              <div className="publication-icon">📄</div>
+              <div className="publication-icon"><FileText aria-hidden="true" /></div>
               <h3>Artículo Académico</h3>
               <h4>Filiación, Técnicas de Reproducción Humana Asistida y Subrogación de Vientres</h4>
               <p>Dilemas bioéticos y jurídicos de la reproducción asistida y maternidad subrogada en el derecho internacional privado.</p>
               <div className="publication-meta"><span>Agosto 2022</span><span>•</span><span>Bioética y DIP</span></div>
               <div className="publication-actions">
-                <TrackedLink href="/articulos/bioetica-reproduccion-asistida-subrogacion-vientres" trackEvent="publication_click" trackSource="homepage_read_article" className="read-btn">📖 Leer artículo</TrackedLink>
-                <TrackedLink href="/articulos/trabajo-bioetica.pdf" trackEvent="publication_click" trackSource="homepage_download_pdf" className="download-btn" download>📥 PDF</TrackedLink>
+                <TrackedLink href="/articulos/bioetica-reproduccion-asistida-subrogacion-vientres" trackEvent="publication_click" trackSource="homepage_read_article" className="read-btn"><BookOpen aria-hidden="true" /> Leer artículo</TrackedLink>
+                <TrackedLink href="/articulos/trabajo-bioetica.pdf" trackEvent="publication_click" trackSource="homepage_download_pdf" className="download-btn" download><Download aria-hidden="true" /> PDF</TrackedLink>
               </div>
             </div>
             <div className="publication-card">
-              <div className="publication-icon">📄</div>
+              <div className="publication-icon"><FileText aria-hidden="true" /></div>
               <h3>Artículo Académico</h3>
               <h4>Finanzas en el Derecho Musulmán</h4>
               <p>Análisis de las finanzas islámicas, sus principios basados en la Sharía y los contratos compatibles con el derecho musulmán.</p>
               <div className="publication-meta"><span>Octubre 2023</span><span>•</span><span>Derecho Comparado</span></div>
               <div className="publication-actions">
-                <TrackedLink href="/articulos/finanzas-islamicas-derecho-musulman" trackEvent="publication_click" trackSource="homepage_read_article" className="read-btn">📖 Leer artículo</TrackedLink>
-                <TrackedLink href="/articulos/trabajo-finanzas-islamicas-para-el-dial.pdf" trackEvent="publication_click" trackSource="homepage_download_pdf" className="download-btn" download>📥 PDF</TrackedLink>
+                <TrackedLink href="/articulos/finanzas-islamicas-derecho-musulman" trackEvent="publication_click" trackSource="homepage_read_article" className="read-btn"><BookOpen aria-hidden="true" /> Leer artículo</TrackedLink>
+                <TrackedLink href="/articulos/trabajo-finanzas-islamicas-para-el-dial.pdf" trackEvent="publication_click" trackSource="homepage_download_pdf" className="download-btn" download><Download aria-hidden="true" /> PDF</TrackedLink>
               </div>
             </div>
             <div className="publication-card">
-              <div className="publication-icon">📄</div>
+              <div className="publication-icon"><FileText aria-hidden="true" /></div>
               <h3>Análisis Jurisprudencial</h3>
               <h4>Identidad de Género: Una Mirada Esperanzadora</h4>
               <p>Comentario sobre un fallo innovador de cambio de prenombre sin modificar género, analizando capacidad progresiva.</p>
               <div className="publication-meta"><span>Diciembre 2021</span><span>•</span><span>Derechos del Niño</span></div>
               <div className="publication-actions">
-                <TrackedLink href="/articulos/identidad-de-genero-analisis-fallo" trackEvent="publication_click" trackSource="homepage_read_article" className="read-btn">📖 Leer artículo</TrackedLink>
-                <TrackedLink href="/articulos/comentario-a-fallo-sobre-identidad-de-genero.pdf" trackEvent="publication_click" trackSource="homepage_download_pdf" className="download-btn" download>📥 PDF</TrackedLink>
+                <TrackedLink href="/articulos/identidad-de-genero-analisis-fallo" trackEvent="publication_click" trackSource="homepage_read_article" className="read-btn"><BookOpen aria-hidden="true" /> Leer artículo</TrackedLink>
+                <TrackedLink href="/articulos/comentario-a-fallo-sobre-identidad-de-genero.pdf" trackEvent="publication_click" trackSource="homepage_download_pdf" className="download-btn" download><Download aria-hidden="true" /> PDF</TrackedLink>
               </div>
             </div>
             <div className="publication-card">
-              <div className="publication-icon">📄</div>
+              <div className="publication-icon"><FileText aria-hidden="true" /></div>
               <h3>Artículo Académico</h3>
               <h4>Historia del Derecho Musulmán y Sustracción de Menores</h4>
               <p>Caso Shaban-Arias Uriburu: análisis de sustracción internacional con elementos de derecho islámico.</p>
               <div className="publication-meta"><span>Noviembre 2007</span><span>•</span><span>DIP y Derecho Islámico</span></div>
               <div className="publication-actions">
-                <TrackedLink href="/articulos/historia-derecho-musulman-sustraccion-menores" trackEvent="publication_click" trackSource="homepage_read_article" className="read-btn">📖 Leer artículo</TrackedLink>
-                <TrackedLink href="/articulos/historia-del-derecho-musulm-n-caso-sustracci-n-internacional-de-menores-shaban-arias-uriburu.pdf" trackEvent="publication_click" trackSource="homepage_download_pdf" className="download-btn" download>📥 PDF</TrackedLink>
+                <TrackedLink href="/articulos/historia-derecho-musulman-sustraccion-menores" trackEvent="publication_click" trackSource="homepage_read_article" className="read-btn"><BookOpen aria-hidden="true" /> Leer artículo</TrackedLink>
+                <TrackedLink href="/articulos/historia-del-derecho-musulm-n-caso-sustracci-n-internacional-de-menores-shaban-arias-uriburu.pdf" trackEvent="publication_click" trackSource="homepage_download_pdf" className="download-btn" download><Download aria-hidden="true" /> PDF</TrackedLink>
               </div>
             </div>
             <div className="publication-card">
-              <div className="publication-icon">📄</div>
+              <div className="publication-icon"><FileText aria-hidden="true" /></div>
               <h3>Artículo Académico</h3>
               <h4>Interés Superior del Niño vs. Tratados Internacionales</h4>
               <p>Análisis del conflicto entre el principio del interés superior del niño y obligaciones de tratados internacionales.</p>
               <div className="publication-meta"><span>Marzo 2015</span><span>•</span><span>Revista Panamá</span></div>
               <div className="publication-actions">
-                <TrackedLink href="/articulos/interes-superior-nino-tratados-internacionales" trackEvent="publication_click" trackSource="homepage_read_article" className="read-btn">📖 Leer artículo</TrackedLink>
-                <TrackedLink href="/articulos/interes-superior-del-nino-vs-cumplimiento-de-tratados-internacionales-revista-panama.pdf" trackEvent="publication_click" trackSource="homepage_download_pdf" className="download-btn" download>📥 PDF</TrackedLink>
+                <TrackedLink href="/articulos/interes-superior-nino-tratados-internacionales" trackEvent="publication_click" trackSource="homepage_read_article" className="read-btn"><BookOpen aria-hidden="true" /> Leer artículo</TrackedLink>
+                <TrackedLink href="/articulos/interes-superior-del-nino-vs-cumplimiento-de-tratados-internacionales-revista-panama.pdf" trackEvent="publication_click" trackSource="homepage_download_pdf" className="download-btn" download><Download aria-hidden="true" /> PDF</TrackedLink>
               </div>
             </div>
             <div className="publication-card">
-              <div className="publication-icon">📄</div>
+              <div className="publication-icon"><FileText aria-hidden="true" /></div>
               <h3>Artículo Académico</h3>
               <h4>Problemas del DIP en Divorcio Internacional</h4>
               <p>Análisis de jurisdicción, ley aplicable y reconocimiento de sentencias extranjeras en casos de divorcio.</p>
               <div className="publication-meta"><span>Noviembre 2007</span><span>•</span><span>DIP</span></div>
               <div className="publication-actions">
-                <TrackedLink href="/articulos/analisis-problemas-dip-divorcio-internacional" trackEvent="publication_click" trackSource="homepage_read_article" className="read-btn">📖 Leer artículo</TrackedLink>
-                <TrackedLink href="/articulos/analisis-de-los-problemas-generales-del-derecho-internacional-privado-vinculados-a-un-divorcio-de.pdf" trackEvent="publication_click" trackSource="homepage_download_pdf" className="download-btn" download>📥 PDF</TrackedLink>
+                <TrackedLink href="/articulos/analisis-problemas-dip-divorcio-internacional" trackEvent="publication_click" trackSource="homepage_read_article" className="read-btn"><BookOpen aria-hidden="true" /> Leer artículo</TrackedLink>
+                <TrackedLink href="/articulos/analisis-de-los-problemas-generales-del-derecho-internacional-privado-vinculados-a-un-divorcio-de.pdf" trackEvent="publication_click" trackSource="homepage_download_pdf" className="download-btn" download><Download aria-hidden="true" /> PDF</TrackedLink>
               </div>
             </div>
           </div>
@@ -775,7 +800,7 @@ export default function HomePage() {
           <h3 className="section-subtitle-extra">Publicaciones Académicas (RIDCA - AIDCA)</h3>
           <div className="publications-grid">
             <div className="publication-card">
-              <div className="publication-icon">📄</div>
+              <div className="publication-icon"><FileText aria-hidden="true" /></div>
               <h3>RIDCA - Revista Iberoamericana</h3>
               <h4>Un nuevo instrumento internacional en materia de niñez se incorpora a la República Argentina</h4>
               <p>Artículo de María Andrea Esparza sobre la Convención de La Haya de 1996 y la protección internacional de la niñez.</p>
@@ -786,63 +811,63 @@ export default function HomePage() {
               </div>
             </div>
             <div className="publication-card">
-              <div className="publication-icon">📄</div>
+              <div className="publication-icon"><FileText aria-hidden="true" /></div>
               <h3>RIDCA - Revista Iberoamericana</h3>
               <h4>Filiación, técnicas de reproducción humana asistida y subrogación de vientres</h4>
               <p>Dilemas bioéticos en el derecho internacional privado.</p>
               <div className="publication-meta"><span>Diciembre 2022</span><span>•</span><span>RIDCA Nº 2</span></div>
               <div className="publication-actions">
-                <TrackedLink href="/articulos/filiacion-reproduccion-asistida-subrogacion-dip" trackEvent="publication_click" trackSource="homepage_read_article" className="read-btn">📖 Leer artículo</TrackedLink>
+                <TrackedLink href="/articulos/filiacion-reproduccion-asistida-subrogacion-dip" trackEvent="publication_click" trackSource="homepage_read_article" className="read-btn"><BookOpen aria-hidden="true" /> Leer artículo</TrackedLink>
               </div>
             </div>
             <div className="publication-card">
-              <div className="publication-icon">📄</div>
+              <div className="publication-icon"><FileText aria-hidden="true" /></div>
               <h3>RIDCA - Revista Iberoamericana</h3>
               <h4>Finanzas en el Derecho Musulmán. Un viaje en el tiempo</h4>
               <p>Principios y contratos del comercio islámico.</p>
               <div className="publication-meta"><span>Julio 2023</span><span>•</span><span>RIDCA Nº 3</span></div>
               <div className="publication-actions">
-                <TrackedLink href="/articulos/finanzas-derecho-musulman-ridca" trackEvent="publication_click" trackSource="homepage_read_article" className="read-btn">📖 Leer artículo</TrackedLink>
+                <TrackedLink href="/articulos/finanzas-derecho-musulman-ridca" trackEvent="publication_click" trackSource="homepage_read_article" className="read-btn"><BookOpen aria-hidden="true" /> Leer artículo</TrackedLink>
               </div>
             </div>
             <div className="publication-card">
-              <div className="publication-icon">📄</div>
+              <div className="publication-icon"><FileText aria-hidden="true" /></div>
               <h3>RIDCA - Revista Iberoamericana</h3>
               <h4>Protección internacional de los adultos mayores</h4>
               <p>Marcos convencionales interamericanos y europeos.</p>
               <div className="publication-meta"><span>Diciembre 2023</span><span>•</span><span>RIDCA Nº 4</span></div>
               <div className="publication-actions">
-                <TrackedLink href="/articulos/proteccion-internacional-adultos-mayores" trackEvent="publication_click" trackSource="homepage_read_article" className="read-btn">📖 Leer artículo</TrackedLink>
+                <TrackedLink href="/articulos/proteccion-internacional-adultos-mayores" trackEvent="publication_click" trackSource="homepage_read_article" className="read-btn"><BookOpen aria-hidden="true" /> Leer artículo</TrackedLink>
               </div>
             </div>
             <div className="publication-card">
-              <div className="publication-icon">📄</div>
+              <div className="publication-icon"><FileText aria-hidden="true" /></div>
               <h3>RIDCA - Revista Iberoamericana</h3>
               <h4>Análisis de un fallo sobre identidad de género</h4>
               <p>Una mirada esperanzadora sobre autodeterminación.</p>
               <div className="publication-meta"><span>Julio 2024</span><span>•</span><span>RIDCA Nº 5</span></div>
               <div className="publication-actions">
-                <TrackedLink href="/articulos/identidad-genero-fallo-ridca" trackEvent="publication_click" trackSource="homepage_read_article" className="read-btn">📖 Leer artículo</TrackedLink>
+                <TrackedLink href="/articulos/identidad-genero-fallo-ridca" trackEvent="publication_click" trackSource="homepage_read_article" className="read-btn"><BookOpen aria-hidden="true" /> Leer artículo</TrackedLink>
               </div>
             </div>
             <div className="publication-card">
-              <div className="publication-icon">📄</div>
+              <div className="publication-icon"><FileText aria-hidden="true" /></div>
               <h3>RIDCA - Revista Iberoamericana</h3>
               <h4>Derecho Internacional Privado del Trabajo</h4>
               <p>Análisis de sentencia del TSJ de Venezuela.</p>
               <div className="publication-meta"><span>Marzo 2025</span><span>•</span><span>RIDCA Nº 7</span></div>
               <div className="publication-actions">
-                <TrackedLink href="/articulos/dip-trabajo-sentencia-venezuela" trackEvent="publication_click" trackSource="homepage_read_article" className="read-btn">📖 Leer artículo</TrackedLink>
+                <TrackedLink href="/articulos/dip-trabajo-sentencia-venezuela" trackEvent="publication_click" trackSource="homepage_read_article" className="read-btn"><BookOpen aria-hidden="true" /> Leer artículo</TrackedLink>
               </div>
             </div>
             <div className="publication-card">
-              <div className="publication-icon">📄</div>
+              <div className="publication-icon"><FileText aria-hidden="true" /></div>
               <h3>RIDCA - Revista Iberoamericana</h3>
               <h4>Insolvencia transfronteriza en el derecho europeo</h4>
               <p>Caso INTEREDIL y el TJUE.</p>
               <div className="publication-meta"><span>Diciembre 2025</span><span>•</span><span>RIDCA Nº 8</span></div>
               <div className="publication-actions">
-                <TrackedLink href="/articulos/insolvencia-transfronteriza-derecho-europeo" trackEvent="publication_click" trackSource="homepage_read_article" className="read-btn">📖 Leer artículo</TrackedLink>
+                <TrackedLink href="/articulos/insolvencia-transfronteriza-derecho-europeo" trackEvent="publication_click" trackSource="homepage_read_article" className="read-btn"><BookOpen aria-hidden="true" /> Leer artículo</TrackedLink>
               </div>
             </div>
           </div>
@@ -850,44 +875,44 @@ export default function HomePage() {
           <h3 className="section-subtitle-extra">Otras Publicaciones y Actividades</h3>
           <div className="publications-grid">
             <div className="publication-card">
-              <div className="publication-icon">📄</div>
+              <div className="publication-icon"><FileText aria-hidden="true" /></div>
               <h3>Revista Internacional</h3>
               <h4>Agencias Especializadas en Ley Islámica</h4>
               <p>Análisis de las agencias y comités de expertos (Sharia boards) en el tráfico financiero islámico, las fatawa y la práctica del opinion shopping.</p>
               <div className="publication-meta"><span>Septiembre 2024</span><span>•</span><span>Revista Internacional Personalidades Jurídicas, Vol. 1</span></div>
               <div className="publication-actions">
-                <TrackedLink href="/articulos/agencias-especializadas-ley-islamica" trackEvent="publication_click" trackSource="homepage_read_article" className="read-btn">📖 Leer artículo</TrackedLink>
+                <TrackedLink href="/articulos/agencias-especializadas-ley-islamica" trackEvent="publication_click" trackSource="homepage_read_article" className="read-btn"><BookOpen aria-hidden="true" /> Leer artículo</TrackedLink>
               </div>
             </div>
             <div className="publication-card">
-              <div className="publication-icon">📄</div>
+              <div className="publication-icon"><FileText aria-hidden="true" /></div>
               <h3>Artículo en Repositorio UBA</h3>
               <h4>&ldquo;Problemáticas en torno a la Restitución Internacional de Niños, Niñas y Adolescentes&rdquo;</h4>
               <p>Análisis especializado sobre los desafíos jurídicos en casos de sustracción internacional de menores conforme al Convenio de La Haya de 1980.</p>
               <div className="publication-meta"><span>Repositorio UBA</span><span>•</span><span>Derecho Internacional Privado</span></div>
               <div className="publication-actions">
-                <TrackedLink href="/articulos/problematicas-en-torno-a-la-restitucion-internacional-de-ninos-ninas-y-adolescentes7911.pdf" trackEvent="publication_click" trackSource="homepage_download_pdf" className="download-btn" target="_blank" download>📥 Descargar PDF</TrackedLink>
-                <TrackedLink href="https://repositoriouba.sisbi.uba.ar/gsdl/collect/juridica/index/assoc/HWA_7911.dir/7911.PDF" trackEvent="publication_click" trackSource="homepage_external_link" className="external-btn" target="_blank" rel="noopener noreferrer">🔗 Ver en UBA</TrackedLink>
+                <TrackedLink href="/articulos/problematicas-en-torno-a-la-restitucion-internacional-de-ninos-ninas-y-adolescentes7911.pdf" trackEvent="publication_click" trackSource="homepage_download_pdf" className="download-btn" target="_blank" download><Download aria-hidden="true" /> Descargar PDF</TrackedLink>
+                <TrackedLink href="https://repositoriouba.sisbi.uba.ar/gsdl/collect/juridica/index/assoc/HWA_7911.dir/7911.PDF" trackEvent="publication_click" trackSource="homepage_external_link" className="external-btn" target="_blank" rel="noopener noreferrer"><ExternalLink aria-hidden="true" /> Ver en UBA</TrackedLink>
               </div>
             </div>
             <div className="publication-card">
-              <div className="publication-icon">🎥</div>
+              <div className="publication-icon"><Video aria-hidden="true" /></div>
               <h3>Conferencia Magistral</h3>
               <h4>&ldquo;El Matrimonio y sus Efectos Internacionales&rdquo;</h4>
               <p>Disertación especializada sobre los aspectos jurídicos del matrimonio en el ámbito del derecho internacional privado.</p>
               <div className="publication-meta"><span>YouTube</span><span>•</span><span>7 de Septiembre 2021</span></div>
               <div className="publication-actions">
-                <TrackedLink href="https://www.youtube.com/watch?v=lgmqemeKqA0" trackEvent="publication_click" trackSource="homepage_video_link" className="video-btn" target="_blank" rel="noopener noreferrer">▶️ Ver Video</TrackedLink>
+                <TrackedLink href="https://www.youtube.com/watch?v=lgmqemeKqA0" trackEvent="publication_click" trackSource="homepage_video_link" className="video-btn" target="_blank" rel="noopener noreferrer"><Play aria-hidden="true" /> Ver Video</TrackedLink>
               </div>
             </div>
             <div className="publication-card">
-              <div className="publication-icon">🌍</div>
+              <div className="publication-icon"><Globe aria-hidden="true" /></div>
               <h3>Membresía Internacional</h3>
               <h4>ASIME - Asociación de Profesionales contra la Sustracción Internacional de Menores</h4>
               <p>Miembro activo de la asociación española dedicada a combatir la sustracción internacional de menores.</p>
               <div className="publication-meta"><span>España</span><span>•</span><span>Derecho Internacional</span></div>
               <div className="publication-actions">
-                <TrackedLink href="https://www.asime.org/andrea-esparza/" trackEvent="publication_click" trackSource="homepage_external_link" className="external-btn" target="_blank" rel="noopener noreferrer">🔗 Ver Perfil ASIME</TrackedLink>
+                <TrackedLink href="https://www.asime.org/andrea-esparza/" trackEvent="publication_click" trackSource="homepage_external_link" className="external-btn" target="_blank" rel="noopener noreferrer"><ExternalLink aria-hidden="true" /> Ver Perfil ASIME</TrackedLink>
               </div>
             </div>
           </div>
@@ -942,7 +967,7 @@ export default function HomePage() {
           <div className="contact-info-centered">
             <div className="contact-methods">
               <div className="contact-item">
-                <div className="contact-icon">📍</div>
+                <div className="contact-icon"><MapPin aria-hidden="true" /></div>
                 <strong>Dirección</strong>
                 <TrackedLink
                   href="https://www.google.com/maps/place/Dra+Andrea+Esparza/@-34.6009193,-58.3894919,17z/data=!4m8!3m7!1s0x95bccb9af98c8873:0x606d2ea88931f07f!8m2!3d-34.6009237!4d-58.386917!9m1!1b1!16s%2Fg%2F11yt2stsc0?entry=ttu"
@@ -955,12 +980,12 @@ export default function HomePage() {
                 </TrackedLink>
               </div>
               <div className="contact-item">
-                <div className="contact-icon">✉️</div>
+                <div className="contact-icon"><Mail aria-hidden="true" /></div>
                 <strong>Email</strong>
                 <TrackedLink href="mailto:estudiomaesparza@gmail.com" trackEvent="email_click" trackSource="contact_section">estudiomaesparza@gmail.com</TrackedLink>
               </div>
               <div className="contact-item">
-                <div className="contact-icon">💬</div>
+                <div className="contact-icon"><MessageCircle aria-hidden="true" /></div>
                 <strong>WhatsApp</strong>
                 <TrackedLink
                   href="https://wa.me/5491155617919?text=Hola%20Dra.%20Esparza,%20vengo%20de%20https://draandreaesparza.com%20y%20me%20gustar%C3%ADa%20solicitar%20una%20consulta%20legal."
@@ -973,12 +998,12 @@ export default function HomePage() {
                 </TrackedLink>
               </div>
               <div className="contact-item">
-                <div className="contact-icon" aria-hidden="true">☎</div>
+                <div className="contact-icon" aria-hidden="true"><Phone aria-hidden="true" /></div>
                 <strong>Teléfono</strong>
                 <TrackedLink href="tel:+5491155617919" trackEvent="phone_click" trackSource="contact_section">Llamar al +54 9 11 5561-7919</TrackedLink>
               </div>
               <div className="contact-item">
-                <div className="contact-icon">💼</div>
+                <div className="contact-icon"><ExternalLink aria-hidden="true" /></div>
                 <strong>LinkedIn</strong>
                 <a href="https://www.linkedin.com/in/mar%C3%ADa-andrea-esparza-b478608b" target="_blank" rel="noopener noreferrer">Andrea Esparza</a>
               </div>
